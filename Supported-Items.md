@@ -1,4 +1,4 @@
-Supported items will emit light in entity's (including player's) main hand, offhand or head armor slot, in item frames or on the ground. They are broken down into light level 15, 9 and 6 items shown below.
+Supported items will emit light in an entity's (including players) main hand, offhand or head armor slot, in item frames or on the ground. They are broken down into light level 15, 9 and 6 items shown below.
 
 Additionally, any enchanted item, including worn armor, will emit light level 6. 
 
@@ -27,7 +27,6 @@ Fire Aspect enchanted items will emit light level 9.
 ![Glow Ink Sac](https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/75/Glow_Ink_Sac_JE1_BE1.png/revision/latest/scale-to-width-down/100)
 ![Glow Item Frame](https://static.wikia.nocookie.net/minecraft_gamepedia/images/5/55/Glow_Item_Frame_%28item%29_JE2.png/revision/latest/scale-to-width-down/100)
 ![Glow Berries](https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/93/Glow_Berries_JE1_BE1.png/revision/latest/scale-to-width-down/100)
-![Glow Lichen](https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/a1/Glow_Lichen_%28texture%29_JE1.png/revision/latest/scale-to-width-down/100)
 ![Prismarine Crystals](https://static.wikia.nocookie.net/minecraft_gamepedia/images/e/e3/Prismarine_Crystals_JE2_BE2.png/revision/latest/scale-to-width-down/100)
 ![Blaze Rod](https://static.wikia.nocookie.net/minecraft_gamepedia/images/8/87/Blaze_Rod_JE1_BE1.png/revision/latest/scale-to-width-down/100)
 ![Spectral Arrow](https://static.wikia.nocookie.net/minecraft_gamepedia/images/5/54/Spectral_Arrow_%28item%29_JE2.png/revision/latest/scale-to-width-down/100)
@@ -39,5 +38,6 @@ Fire Aspect enchanted items will emit light level 9.
 ![Nether Star](https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/d0/Nether_Star_JE3_BE2.png/revision/latest/scale-to-width-down/100)
 ![Blaze Powder](https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/7c/Blaze_Powder_JE2_BE1.png/revision/latest/scale-to-width-down/100)
 ![Amethyst Shard](https://static.wikia.nocookie.net/minecraft_gamepedia/images/6/61/Amethyst_Shard_JE2_BE1.png/revision/latest/scale-to-width-down/100)
+![Glow Lichen](https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/a1/Glow_Lichen_%28texture%29_JE1.png/revision/latest/scale-to-width-down/100)
 ![Ender Chest](https://static.wikia.nocookie.net/minecraft/images/5/5d/EnderChestNew.png/revision/latest/scale-to-width-down/100)
 
