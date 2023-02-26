@@ -1,6 +1,6 @@
 <br>
 <p align="center">
-<a href="https://www.curseforge.com/minecraft/texture-packs/dynamic-lights">
+<a href="https://www.curseforge.com/minecraft/texture-packs/tschipcrafts-dynamic-lights">
 <img width="40px" alt="CurseForge logo" title="View data pack on CurseForge" src="https://tschipcraft.ddns.net/mod_resources/curseforge.svg">
 </a>
 
