@@ -18,7 +18,7 @@ However, right now this is just an idea and may present itself impracticable to 
 <a href="https://github.com/bradleyq/light_painter">
   <picture>
     <source 
-      srcset="https://github-readme-stats.vercel.app/api/pin/?username=bradleyq&repo=light_painter&theme=github_dark&show_owner=true"
+      srcset="https://github-readme-stats.vercel.app/api/pin/?username=bradleyq&repo=light_painter&theme=github_dark&show_owner=true&border_color=30363d"
       media="(prefers-color-scheme: dark)"
       height=140px
     />
