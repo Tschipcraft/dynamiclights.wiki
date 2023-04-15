@@ -3,6 +3,7 @@
 ### Data Pack Features
 - [[Supported Items|Supported-Items]]
 - [[Supported Entities|Supported-Entities]]
+- [[Planned Features|Planned-Features]]
 
 ### Menu
 ![Menu](https://tschipcraft.ddns.net/mod_resources/dynamic-lights/menu.png)
