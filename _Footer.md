@@ -29,7 +29,7 @@
 
 <p align="center">
 <a href="https://ko-fi.com/tschipcraft">
-<img width="250px" title="Support me on Ko-fi to help me keep making data packs" alt="Ko-fi button" src="https://storage.ko-fi.com/cdn/brandasset/kofi_button_red.png">
+<img width="250px" height="40px" title="Support me on Ko-fi to help me keep making data packs" alt="Ko-fi button" src="https://storage.ko-fi.com/cdn/brandasset/kofi_button_red.png">
 </a>
 </p>
 <br>
