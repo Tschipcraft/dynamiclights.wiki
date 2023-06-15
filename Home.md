@@ -6,13 +6,14 @@
 - [[Planned Features|Planned-Features]]
 
 ### Menu
-![Menu](https://tschipcraft.ddns.net/mod_resources/dynamic-lights/menu.png)
-
-To display the menu, use `/trigger tschipcraft.menu`. This command will work for all my other data packs in the future as well.
-You will find an 'Reset', 'Uninstall', 'Report an issue' and 'Check for updates' button.
+![Menu](https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/menu.svg)
+<br>
+This menu can be accessed with the command `/trigger tschipcraft.menu`.
 
 ### Available Settings
-Lights will only update in a radius of 65 blocks around any player not residing in spectator mode, to disable this limitation, use `/scoreboard players set $global ts.dl.unlimited 1`.
+![Settings](https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/settings.svg)
+<br>
+This menu can be accessed with the command `/function dynamiclights:settings` or via the menu mentioned above in game.
 
 This data pack features a version checker which notifies you, if you are playing with an (to the data pack) unknown version. If the data pack works fine on a newer Minecraft version, and I'm just too lazy to update it in time, you can turn it off with the command `/scoreboard players set $global tvc_ignore 1`.
 
