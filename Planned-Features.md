@@ -1,8 +1,5 @@
 ## Planned
-- Better system for cancelling out lower light levels and reducing block updates
-- Tag list integration for items inside item frames and item entities (right now they are hard-coded, since they can't be compared to tags using predicates)
 - Support for falling blocks and possibly display entities
-- Water sensitive items including sound cues
 - Store light positions globally to fix possible leftovers after uninstallation
 
 ## Colored Lights
