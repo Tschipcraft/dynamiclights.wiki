@@ -16,7 +16,7 @@ This menu can be accessed with the command `/trigger tschipcraft.menu`.
 This menu can be accessed with the command `/function dynamiclights:settings` or via the menu mentioned above in game.
 
 * **Water Sensitivity Check:** If enabled, some items will turn off while others turn on inside water
-  * **Sound Cues:** If enabled, plays sounds when items turn on or off inside water. Also affects sound Cues from Riptide and Channeling enchanted tridents
+  * **Sound Cues:** If enabled, plays sounds when items turn on or off inside water. Also affects sound cues from Riptide and Channeling enchanted tridents.
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mqxx/GitHub-Markdown/main/blockquotes/badge/light-theme/note.svg"><img alt="Note" src="https://raw.githubusercontent.com/Mqxx/GitHub-Markdown/main/blockquotes/badge/dark-theme/note.svg"></picture><br>
 Enabling light emitting from enchanted items could lead to decreased performance of mob farms.
