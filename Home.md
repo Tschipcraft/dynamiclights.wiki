@@ -15,6 +15,12 @@ This menu can be accessed with the command `/trigger tschipcraft.menu`.
 <br>
 This menu can be accessed with the command `/function dynamiclights:settings` or via the menu mentioned above in game.
 
+* **Water Sensitivity Check:** If enabled, some items will turn off while others turn on inside water
+  * **Sound Cues:** If enabled, plays sounds when items turn on or off inside water. Also affects sound Cues from Riptide and Channeling enchanted tridents
+
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mqxx/GitHub-Markdown/main/blockquotes/badge/light-theme/note.svg"><img alt="Note" src="https://raw.githubusercontent.com/Mqxx/GitHub-Markdown/main/blockquotes/badge/dark-theme/note.svg"></picture><br>
+Enabling light emitting from enchanted items could lead to decreased performance of mob farms.
+
 This data pack features a version checker which notifies you, if you are playing with an (to the data pack) unknown version. If the data pack works fine on a newer Minecraft version, and I'm just too lazy to update it in time, you can turn it off with the command `/scoreboard players set $global tvc_ignore 1`.
 
 ### Compatibility
@@ -36,9 +42,9 @@ This has some advantages and drawbacks:
 If you encounter stray light blocks after uninstallation (explained above), try running these three commands in order.
 
 ```
-execute as @e[type=minecraft:marker,tag=ts.dynamiclights.light] at @s if block ~ ~ ~ minecraft:light[waterlogged=true] run fill ~ ~ ~ ~ ~ ~ minecraft:water replace light
-execute as @e[type=minecraft:marker,tag=ts.dynamiclights.light] at @s if block ~ ~ ~ minecraft:light[waterlogged=false] run fill ~ ~ ~ ~ ~ ~ minecraft:air replace light
-kill @e[type=minecraft:marker,tag=ts.dynamiclights.light]
+execute as @e[type=minecraft:marker,tag=ts.dl.light] at @s if block ~ ~ ~ minecraft:light[waterlogged=true] run fill ~ ~ ~ ~ ~ ~ minecraft:water replace light
+execute as @e[type=minecraft:marker,tag=ts.dl.light] at @s if block ~ ~ ~ minecraft:light[waterlogged=false] run fill ~ ~ ~ ~ ~ ~ minecraft:air replace light
+kill @e[type=minecraft:marker,tag=ts.dl.light]
 ```
 
 </details>
