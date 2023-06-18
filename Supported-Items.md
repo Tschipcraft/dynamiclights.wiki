@@ -2,7 +2,11 @@ Supported items will emit light in an entity's (including players) main hand, of
 
 Additionally, any enchanted item, including worn armor, will emit light level 6. 
 
-Fire Aspect enchanted items will emit light level 9.
+Fire Aspect enchanted items as well as Riptide enchanted tridents underwater or Channeling enchanted tridents during a thunderstorm will emit light level 9.
+
+Amethyst trimmed Armor will emit light level 6.
+
+This behaviour can be customized.
 
 ## Light Level 15 Items
 ![Torch](https://static.wikia.nocookie.net/minecraft_gamepedia/images/c/c9/Torch_%28texture%29_JE3_BE2.png/revision/latest/scale-to-width-down/100)
@@ -28,6 +32,7 @@ Fire Aspect enchanted items will emit light level 9.
 ![Glow Item Frame](https://static.wikia.nocookie.net/minecraft_gamepedia/images/5/55/Glow_Item_Frame_%28item%29_JE2.png/revision/latest/scale-to-width-down/100)
 ![Glow Berries](https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/93/Glow_Berries_JE1_BE1.png/revision/latest/scale-to-width-down/100)
 ![Prismarine Crystals](https://static.wikia.nocookie.net/minecraft_gamepedia/images/e/e3/Prismarine_Crystals_JE2_BE2.png/revision/latest/scale-to-width-down/100)
+![Sea Pickles](https://static.wikia.nocookie.net/minecraft_gamepedia/images/1/10/Sea_Pickle_%28item%29_JE1_BE1.png/revision/latest/scale-to-width/100)
 ![Blaze Rod](https://static.wikia.nocookie.net/minecraft_gamepedia/images/8/87/Blaze_Rod_JE1_BE1.png/revision/latest/scale-to-width-down/100)
 ![Spectral Arrow](https://static.wikia.nocookie.net/minecraft_gamepedia/images/5/54/Spectral_Arrow_%28item%29_JE2.png/revision/latest/scale-to-width-down/100)
 ![End Crystal](https://static.wikia.nocookie.net/minecraft_gamepedia/images/f/f2/End_Crystal_%28item%29_JE2_BE2.png/revision/latest/scale-to-width-down/100)
@@ -38,6 +43,8 @@ Fire Aspect enchanted items will emit light level 9.
 ![Nether Star](https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/d0/Nether_Star_JE3_BE2.png/revision/latest/scale-to-width-down/100)
 ![Blaze Powder](https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/7c/Blaze_Powder_JE2_BE1.png/revision/latest/scale-to-width-down/100)
 ![Amethyst Shard](https://static.wikia.nocookie.net/minecraft_gamepedia/images/6/61/Amethyst_Shard_JE2_BE1.png/revision/latest/scale-to-width-down/100)
+![Amethyst Cluster](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/08/Amethyst_Cluster_%28texture%29_JE1_BE1.png/revision/latest/scale-to-width-down/100)
 ![Glow Lichen](https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/a1/Glow_Lichen_%28texture%29_JE1.png/revision/latest/scale-to-width-down/100)
 ![Ender Chest](https://static.wikia.nocookie.net/minecraft/images/5/5d/EnderChestNew.png/revision/latest/scale-to-width-down/100)
 
+#### Light Level 3 Items coming soon
