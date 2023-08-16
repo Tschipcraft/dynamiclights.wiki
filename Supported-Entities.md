@@ -7,6 +7,8 @@ All entities except technical entities (e.g. area effect clouds, markers, leash 
 
 Additionally, the following entities will always emit light.
 
+If you want these entities to be changed, let me know [by opening an issue here on GitHub](https://github.com/Tschipcraft/dynamiclights/issues/new?assignees=&labels=enhancement&projects=&template=enhancement.yml) or [[change it yourself|Edit-Supported-Entities]].
+
 ## Light Level 15 Entities
 ![End Crystal](https://static.wikia.nocookie.net/minecraft_gamepedia/images/e/ea/End_Crystal_JE2.gif/revision/latest/scale-to-width-down/160)
 <img width="130px" alt="Dragon Fire Ball" src="https://static.miraheze.org/mcdiscontinuedwiki/5/56/Dragon_Fireball.png">
