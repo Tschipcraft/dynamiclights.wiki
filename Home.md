@@ -1,6 +1,6 @@
 <h2 align="center">Welcome to the Dynamic Lights wiki!</h2>
 
-### Data Pack Features
+### Wiki Pages
 - [[Supported Items|Supported-Items]]
 - [[Supported Entities|Supported-Entities]]
 - [[Planned Features|Planned-Features]]
