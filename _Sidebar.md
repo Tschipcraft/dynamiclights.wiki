@@ -5,4 +5,4 @@
   - [[Edit Supported Entities|Edit-Supported-Entities]]
 - [[Planned Features|Planned-Features]]
 
-[[Return to start|Home]]
+[[Return to Home|Home]]
