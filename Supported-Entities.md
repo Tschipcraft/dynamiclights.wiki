@@ -26,3 +26,4 @@ If you want these entities to be changed, let me know [by opening an issue here 
 
 ## Light Level 6 Entities
 <img width="110px" alt="Primed TNT" title="Primed TNT" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/a2/TNT_JE3_BE2.png/revision/latest/scale-to-width-down/220">
+<img width="65px" alt="Shulker Bullet" title="Shulker Bullet" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/af/Shulker_Bullet.png">
