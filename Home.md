@@ -46,7 +46,7 @@ This has some advantages and drawbacks:
 <summary>Help, I've spotted a light block after uninstallation!</summary>
 If you encounter stray light blocks after uninstallation (explained above), try running these three commands in order.
 
-```
+```mcfunction
 execute as @e[type=minecraft:marker,tag=ts.dl.light] at @s if block ~ ~ ~ minecraft:light[waterlogged=true] run fill ~ ~ ~ ~ ~ ~ minecraft:water replace light
 execute as @e[type=minecraft:marker,tag=ts.dl.light] at @s if block ~ ~ ~ minecraft:light[waterlogged=false] run fill ~ ~ ~ ~ ~ ~ minecraft:air replace light
 kill @e[type=minecraft:marker,tag=ts.dl.light]
