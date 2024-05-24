@@ -1,9 +1,9 @@
 This data pack supports editing light levels for any entity in the game.
 
 
-To edit the light level of an entity, unzip the data pack and locate to _/data/dynamiclights/tags/entity_types/light_level/_. Here you will find the three files `6.json`, `9.json` and `15.json`, each corresponding to the desired light level.
+To edit the light level of an entity, unzip the data pack and locate to _/data/dynamiclights/tags/entity_types/light_level/_. Here you will find the files `3.json`, `6.json`, `9.json`, `12.json` and `15.json`, each corresponding to the desired light level.
 
-Simply add the entity id to the correct file. Make sure that the entity is only mentioned once in any of the files and that the file is correctly formatted to match the JSON specifications.
+Simply add the entity ID to the correct file. Make sure that the entity is only mentioned once in any of the files and that the file is correctly formatted to match the JSON specifications.
 
 [Take a look at the files here on GitHub](https://github.com/Tschipcraft/dynamiclights/tree/master/data/dynamiclights/tags/entity_types/light_level).
 
