@@ -2,16 +2,18 @@ Supported items are broken down into the light levels 15, 12, 9, 6 and 3 shown b
 
 Additionally,
 - Any enchanted item - including worn armor - will emit light level 6.
-- Fire Aspect enchanted items, as well as Riptide enchanted tridents underwater or Channeling enchanted tridents during a thunderstorm will emit light level 9.
+- Fire Aspect enchanted items, as well as Riptide enchanted tridents underwater or Channeling enchanted tridents during a thunderstorm, will emit light level 9.
 - Amethyst trimmed Armor will emit light level 6.
-- Some items will only emit light inside or outside water or rain.
+- Some items will only emit light inside or outside water or rain<sup>[1](#myfootnote1)</sup>.
 
 If you want an item to be added or changed, let me know [by opening an issue here on GitHub](https://github.com/Tschipcraft/dynamiclights/issues/new?assignees=&labels=enhancement&projects=&template=enhancement.yml) or [[change it yourself|Edit-Supported-Items]].
 
-<img height="16px" style="image-rendering: pixelated;" alt="🌊" title="Only emits light inside water or rain" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/water.svg">: Will only emit light inside water or rain  
-<img height="16px" style="image-rendering: pixelated;" alt="❌🌊" title="Does not emit light inside water or rain" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/water_crossed.svg">: Will only emit light outside water or rain  
+<img height="16px" style="image-rendering: pixelated;" alt="🌊" title="Only emits light inside water or rain" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/water.svg">: Will only emit light inside water or rain<sup>[1](#myfootnote1)</sup>  
+<img height="16px" style="image-rendering: pixelated;" alt="❌🌊" title="Does not emit light inside water or rain" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/water_crossed.svg">: Will only emit light outside water or rain<sup>[1](#myfootnote1)</sup>  
 <img height="16px" style="image-rendering: pixelated;" alt="🌩️" title="Only emits light during a thunderstorm" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/lightning.svg">: Will only emit light during a thunderstorm  
 <img height="16px" style="image-rendering: pixelated;" alt="⚙️" title="Applies to more than one item" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/group.svg">: Applies to more than one item
+
+<a name="myfootnote1">1</a>: Rain detection is not available in Minecraft 1.19.3 and below
 
 ## Light Level 15 Items
 <img height="100px" style="image-rendering: pixelated;" alt="Torch" title="Torch (only outside water)" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/TORCH.png"><img height="24px" style="image-rendering: pixelated;" alt="❌🌊" title="Does not emit light inside water or rain" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/water_crossed.svg">
