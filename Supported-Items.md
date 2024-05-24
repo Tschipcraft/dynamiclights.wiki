@@ -1,49 +1,79 @@
-Supported items will emit light in an entity's (including player's) main hand, offhand, or head armor slot, in item frames, or on the ground. They are broken down into light level 15, 9 and 6 items shown below.
+Supported items are broken down into the light levels 15, 12, 9, 6 and 3 shown below.
 
 Additionally,
-- Any enchanted item, including worn armor, will emit light level 6.
-- Fire Aspect enchanted items as well as Riptide enchanted tridents underwater or Channeling enchanted tridents during a thunderstorm will emit light level 9.
+- Any enchanted item - including worn armor - will emit light level 6.
+- Fire Aspect enchanted items, as well as Riptide enchanted tridents underwater or Channeling enchanted tridents during a thunderstorm will emit light level 9.
 - Amethyst trimmed Armor will emit light level 6.
+- Some items will only emit light inside or outside water or rain.
 
 If you want an item to be added or changed, let me know [by opening an issue here on GitHub](https://github.com/Tschipcraft/dynamiclights/issues/new?assignees=&labels=enhancement&projects=&template=enhancement.yml) or [[change it yourself|Edit-Supported-Items]].
 
+<img height="16px" style="image-rendering: pixelated;" alt="🌊" title="Only emits light inside water or rain" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/water.svg">: Will only emit light inside water or rain  
+<img height="16px" style="image-rendering: pixelated;" alt="❌🌊" title="Does not emit light inside water or rain" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/water_crossed.svg">: Will only emit light outside water or rain  
+<img height="16px" style="image-rendering: pixelated;" alt="🌩️" title="Only emits light during a thunderstorm" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/lightning.svg">: Will only emit light during a thunderstorm  
+<img height="16px" style="image-rendering: pixelated;" alt="⚙️" title="Applies to more than one item" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/group.svg">: Applies to more than one item
+
 ## Light Level 15 Items
-<img height="100px" style="image-rendering: pixelated;" alt="Torch" title="Torch (only outside water)" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/c/c9/Torch_%28texture%29_JE3_BE2.png/revision/latest/scale-to-width-down/200">
-<img height="100px" style="image-rendering: pixelated;" alt="Lantern" title="Lantern" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/79/Lantern_(item)_JE1_BE2.png/revision/latest/scale-to-width-down/200">
-<img height="100px" style="image-rendering: pixelated;" alt="Campfire" title="Campfire (only outside water)" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/a2/Campfire_(item)_JE2.png/revision/latest/scale-to-width-down/200">
-<img height="100px" style="image-rendering: pixelated;" alt="Lava Bucket" title="Lava Bucket (only outside water)" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/74/Lava_Bucket_JE2_BE2.png/revision/latest/scale-to-width-down/200">
-<img height="100px" alt="Glow Stone" title="Glow Stone" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/a5/Glowstone_JE4_BE2.png/revision/latest/scale-to-width-down/200">
-<img height="100px" style="image-rendering: pixelated;" alt="Glow Stone Dust" title="Glow Stone Dust" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/25/Glowstone_Dust_JE2_BE2.png/revision/latest/scale-to-width-down/200">
-<img height="100px" alt="Sea Lantern" title="Sea Lantern" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/7f/Sea_Lantern_JE1.gif/revision/latest/scale-to-width-down/400">
-<img height="100px" alt="Jack O' Lantern" title="Jack O' Lantern" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/6/66/Jack_o%27Lantern_%28S%29_JE5.png/revision/latest/scale-to-width-down/200">
-<img height="100px" alt="Shroomlight" title="Shroomlight" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/8/83/Shroomlight_JE1_BE1.png/revision/latest/scale-to-width-down/200">
-<img height="100px" alt="End Rod" title="End Rod" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/dc/End_Rod_%28U%29_JE2_BE2.png/revision/latest/scale-to-width-down/200">
-<img height="100px" alt="Beacon" title="Beacon" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/25/Beacon_JE6_BE2.png/revision/latest/scale-to-width-down/200">
-<img height="100px" alt="Pearlescent Froglight" title="Pearlescent Froglight" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/d6/Pearlescent_Froglight_BE2.png/revision/latest/scale-to-width-down/200">
-<img height="100px" alt="Verdant Froglight" title="Verdant Froglight" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/ad/Verdant_Froglight_BE2.png/revision/latest/scale-to-width-down/200">
-<img height="100px" alt="Ochre Froglight" title="Ochre Froglight" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/f/f1/Ochre_Froglight_BE2.png/revision/latest/scale-to-width-down/200">
+<img height="100px" style="image-rendering: pixelated;" alt="Torch" title="Torch (only outside water)" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/TORCH.png"><img height="24px" style="image-rendering: pixelated;" alt="❌🌊" title="Does not emit light inside water or rain" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/water_crossed.svg">
+<img height="100px" style="image-rendering: pixelated;" alt="Lantern" title="Lantern" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/LANTERN.png">
+<img height="100px" style="image-rendering: pixelated;" alt="Campfire" title="Campfire (only outside water)" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/CAMPFIRE.png"><img height="24px" style="image-rendering: pixelated;" alt="❌🌊" title="Does not emit light inside water or rain" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/water_crossed.svg">
+<img height="100px" style="image-rendering: pixelated;" alt="Lava Bucket" title="Lava Bucket (only outside water)" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/LAVA_BUCKET.png"><img height="24px" style="image-rendering: pixelated;" alt="❌🌊" title="Does not emit light inside water or rain" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/water_crossed.svg">
+<img height="100px" alt="Glow Stone" title="Glow Stone" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/GLOWSTONE.png">
+<img height="100px" alt="Sea Lantern" title="Sea Lantern" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/SEA_LANTERN.png">
+<img height="100px" alt="Jack O' Lantern" title="Jack O' Lantern" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/JACK_O_LANTERN.png">
+<img height="100px" alt="Shroomlight" title="Shroomlight" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/SHROOMLIGHT.png">
+<img height="100px" alt="End Rod" title="End Rod" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/END_ROD.png">
+<img height="100px" alt="Beacon" title="Beacon" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/BEACON.png">
+<img height="90" alt="Conduit" title="Conduit" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/CONDUIT.png">
+<img height="100px" alt="Pearlescent Froglight" title="Pearlescent Froglight" src="https://minecraft.wiki/images/Pearlescent_Froglight_BE2.png">
+<img height="100px" alt="Verdant Froglight" title="Verdant Froglight" src="https://minecraft.wiki/images/Verdant_Froglight_BE2.png">
+<img height="100px" alt="Ochre Froglight" title="Ochre Froglight" src="https://minecraft.wiki/images/Ochre_Froglight_BE2.png">
+
+## Light Level 12 Items
+By default, there are no light level 12 items
 
 ## Light Level 9 Items
-<img height="100px" style="image-rendering: pixelated;" alt="Soul Torch" title="Soul Torch (only outside water)" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/1/1e/Soul_Torch_(texture)_JE1_BE1.png/revision/latest/scale-to-width-down/200">
-<img height="100px" style="image-rendering: pixelated;" alt="Soul Lantern" title="Soul Lantern" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/07/Soul_Lantern_%28item%29_JE2_BE1.png/revision/latest/scale-to-width-down/200">
-<img height="100px" style="image-rendering: pixelated;" alt="Soul Campfire" title="Soul Campfire (only outside water)" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/f/f1/Soul_Campfire_%28item%29_JE2.png/revision/latest/scale-to-width-down/200">
-<img height="100px" style="image-rendering: pixelated;" alt="Glow Ink Sac" title="Glow Ink Sac" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/75/Glow_Ink_Sac_JE1_BE1.png/revision/latest/scale-to-width-down/200">
-<img height="100px" style="image-rendering: pixelated;" alt="Glow Item Frame" title="Glow Item Frame" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/5/55/Glow_Item_Frame_%28item%29_JE2.png/revision/latest/scale-to-width-down/200">
-<img height="100px" style="image-rendering: pixelated;" alt="Glow Berries" title="Glow Berries" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/93/Glow_Berries_JE1_BE1.png/revision/latest/scale-to-width-down/200">
-<img height="100px" style="image-rendering: pixelated;" alt="Prismarine Crystals" title="Prismarine Crystals (only inside water)" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/e/e3/Prismarine_Crystals_JE2_BE2.png/revision/latest/scale-to-width-down/200">
-<img height="100px" style="image-rendering: pixelated;" alt="Sea Pickle" title="Sea Pickle (only inside water)" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/1/10/Sea_Pickle_%28item%29_JE1_BE1.png/revision/latest/scale-to-width/200">
-<img height="100px" style="image-rendering: pixelated;" alt="Blaze Rod" title="Blaze Rod" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/8/87/Blaze_Rod_JE1_BE1.png/revision/latest/scale-to-width-down/200">
-<img height="100px" style="image-rendering: pixelated;" alt="Spectral Arrow" title="Spectral Arrow" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/5/54/Spectral_Arrow_%28item%29_JE2.png/revision/latest/scale-to-width-down/200">
-<img height="100px" style="image-rendering: pixelated;" alt="End Crystal" title="End Crystal" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/f/f2/End_Crystal_%28item%29_JE2_BE2.png/revision/latest/scale-to-width-down/200">
+<img height="100px" style="image-rendering: pixelated;" alt="Soul Torch" title="Soul Torch (only outside water)" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/SOUL_TORCH.png"><img height="24px" style="image-rendering: pixelated;" alt="❌🌊" title="Does not emit light inside water or rain" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/water_crossed.svg">
+<img height="100px" style="image-rendering: pixelated;" alt="Soul Lantern" title="Soul Lantern" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/SOUL_LANTERN.png">
+<img height="100px" style="image-rendering: pixelated;" alt="Soul Campfire" title="Soul Campfire (only outside water)" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/SOUL_CAMPFIRE.png"><img height="24px" style="image-rendering: pixelated;" alt="❌🌊" title="Does not emit light inside water or rain" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/water_crossed.svg">
+<img height="100px" style="image-rendering: pixelated;" alt="Glow Stone Dust" title="Glow Stone Dust" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/GLOWSTONE_DUST.png">
+<img height="100px" style="image-rendering: pixelated;" alt="Blaze Rod" title="Blaze Rod" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/BLAZE_ROD.png">
+<img height="100px" style="image-rendering: pixelated;" alt="Spectral Arrow" title="Spectral Arrow" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/SPECTRAL_ARROW.png">
+<img height="100px" style="image-rendering: pixelated;" alt="Glow Berries" title="Glow Berries" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/GLOW_BERRIES.png">
+<img height="100px" style="image-rendering: pixelated;" alt="Glow Item Frame" title="Glow Item Frame" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/GLOW_ITEM_FRAME.png">
+<img height="100px" style="image-rendering: pixelated;" alt="Glow Ink Sac" title="Glow Ink Sac" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/GLOW_INK_SAC.png">
+<img height="100px" style="image-rendering: pixelated;" alt="Prismarine Crystals" title="Prismarine Crystals (only inside water)" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/PRISMARINE_CRYSTALS.png"><img height="24px" style="image-rendering: pixelated;" alt="🌊" title="Only emits light inside water or rain" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/water.svg">
+<img height="100px" style="image-rendering: pixelated;" alt="Sea Pickle" title="Sea Pickle (only inside water)" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/SEA_PICKLE.png"><img height="24px" style="image-rendering: pixelated;" alt="🌊" title="Only emits light inside water or rain" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/water.svg">
+<img height="100px" alt="Crying Obsidian" title="Crying Obsidian" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/CRYING_OBSIDIAN.png">
+<img height="100px" style="image-rendering: pixelated;" alt="End Crystal" title="End Crystal" src="https://minecraft.wiki/images/End_Crystal_(item)_JE2_BE2.gif">
+<img height="100px" style="image-rendering: pixelated;" alt="Enchanted Trident" title="Trident enchanted with Riptide inside water (toggleable via the settings menu)" src="https://minecraft.wiki/images/Enchanted_Trident_(item).gif"><img height="24px" style="image-rendering: pixelated;" alt="🌊" title="Only emits light inside water or rain" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/water.svg">
+<img height="100px" style="image-rendering: pixelated;" alt="Enchanted Trident" title="Trident enchanted with Channeling during a thunderstorm (toggleable via the settings menu)" src="https://minecraft.wiki/images/Enchanted_Trident_(item).gif"><img height="24px" style="image-rendering: pixelated;" alt="🌩️" title="Only emits light during a thunderstorm" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/lightning.svg">
+<img height="100px" style="image-rendering: pixelated;" alt="Enchanted Sword" title="Items enchanted with Fire Aspect (toggleable via the settings menu)" src="https://minecraft.wiki/images/Enchanted_Wooden_Sword.gif">
+<img height="24px" style="image-rendering: pixelated;" alt="⚙️" title="Applies to more than one item" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/group.svg">
 
 ## Light Level 6 Items
-<img height="100px" style="image-rendering: pixelated;" alt="Redstone Torch" title="Redstone Torch (only outside water)" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/05/On_Redstone_Torch_%28texture%29_JE2_BE2.png/revision/latest/scale-to-width-down/200">
-<img height="100px" style="image-rendering: pixelated;" alt="Fire Charge" title="Fire Charge (only outside water)" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/3/3b/Fire_Charge_JE2_BE2.png/revision/latest/scale-to-width-down/200">
-<img height="100px" style="image-rendering: pixelated;" alt="Nether Star" title="Nether Star" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/d0/Nether_Star_JE3_BE2.png/revision/latest/scale-to-width-down/200">
-<img height="100px" style="image-rendering: pixelated;" alt="Blaze Powder" title="Blaze Powder" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/7c/Blaze_Powder_JE2_BE1.png/revision/latest/scale-to-width-down/200">
-<img height="100px" style="image-rendering: pixelated;" alt="Amethyst Shard" title="Amethyst Shard" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/6/61/Amethyst_Shard_JE2_BE1.png/revision/latest/scale-to-width-down/200">
-<img height="100px" style="image-rendering: pixelated;" alt="Amethyst Cluster" title="Amethyst Cluster" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/08/Amethyst_Cluster_%28texture%29_JE1_BE1.png/revision/latest/scale-to-width-down/200">
-<img height="100px" style="image-rendering: pixelated;" alt="Glow Lichen" title="Glow Lichen" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/a1/Glow_Lichen_%28texture%29_JE1.png/revision/latest/scale-to-width-down/200">
-<img height="100px" alt="Ender Chest" title="Ender Chest" src="https://static.wikia.nocookie.net/minecraft/images/5/5d/EnderChestNew.png/revision/latest/scale-to-width-down/200">
+<img height="100px" style="image-rendering: pixelated;" alt="Redstone Torch" title="Redstone Torch (only outside water)" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/REDSTONE_TORCH.png"><img height="24px" style="image-rendering: pixelated;" alt="❌🌊" title="Does not emit light inside water or rain" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/water_crossed.svg">
+<img height="100px" style="image-rendering: pixelated;" alt="Fire Charge" title="Fire Charge (only outside water)" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/FIRE_CHARGE.png"><img height="24px" style="image-rendering: pixelated;" alt="❌🌊" title="Does not emit light inside water or rain" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/water_crossed.svg">
+<img height="100px" style="image-rendering: pixelated;" alt="Blaze Powder" title="Blaze Powder" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/BLAZE_POWDER.png">
+<img height="100px" style="image-rendering: pixelated;" alt="Nether Star" title="Nether Star" src="https://minecraft.wiki/images/Nether_Star.gif">
+<img height="100px" style="image-rendering: pixelated;" alt="Amethyst Cluster" title="Amethyst Cluster" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/AMETHYST_CLUSTER.png">
+<img height="100px" style="image-rendering: pixelated;" alt="Amethyst Shard" title="Amethyst Shard" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/AMETHYST_SHARD.png">
+<img height="100px" style="image-rendering: pixelated;" alt="Glow Lichen" title="Glow Lichen" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/GLOW_LICHEN.png">
+<img height="100px" style="image-rendering: pixelated;" alt="Enchanted Golden Apple" title="Enchanted Golden Apple" src="https://minecraft.wiki/images/Enchanted_Golden_Apple_JE2_BE2.gif">
+<img height="100px" alt="Enchanting Table" title="Enchanting Table" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/ENCHANTING_TABLE.png">
+<img height="100px" alt="Ender Chest" title="Ender Chest" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/ENDER_CHEST.png">
+<img height="100px" alt="Sculk Catalyst" title="Sculk Catalyst" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/SCULK_CATALYST.png">
+<img height="100px" alt="Vault" title="(upcoming 1.21) Vault" src="https://minecraft.wiki/images/Vault_JE4_BE4.png">
+<img height="100px" style="image-rendering: pixelated;" alt="All enchanted items" title="All enchanted items (toggleable via the settings menu)" src="https://minecraft.wiki/images/Enchanted_Book.gif">
+<img height="24px" style="image-rendering: pixelated;" alt="⚙️" title="Applies to more than one item" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/group.svg">
 
-#### Light Level 3 Items coming soon
+## Light Level 3 Items
+<img height="100px" alt="Magma Block" title="Magma Block" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/MAGMA_BLOCK.png">
+<img height="100px" style="image-rendering: pixelated;" alt="Magma Cream" title="Magma Cream" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/MAGMA_CREAM.png">
+<img height="100px" style="image-rendering: pixelated;" alt="Totem of Undying" title="Totem of Undying" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/TOTEM_OF_UNDYING.png">
+<img height="100px" style="image-rendering: pixelated;" alt="Large Amethyst Bud" title="Large Amethyst Bud" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/LARGE_AMETHYST_BUD.png">
+<img height="100px" style="image-rendering: pixelated;" alt="Medium Amethyst Bud" title="Medium Amethyst Bud" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/MEDIUM_AMETHYST_BUD.png">
+<img height="100px" style="image-rendering: pixelated;" alt="Small Amethyst Bud" title="Small Amethyst Bud" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/SMALL_AMETHYST_BUD.png">
+<img height="100px" style="image-rendering: pixelated;" alt="Heart of the Sea" title="Heart of the Sea (only inside water)" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/HEART_OF_THE_SEA.png"><img height="24px" style="image-rendering: pixelated;" alt="🌊" title="Only emits light inside water or rain" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/water.svg">
+<img height="100px" style="image-rendering: pixelated;" alt="Amethyst Trimmed Armor" title="Amethyst Trimmed Armor (toggleable via the settings menu)" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/amethyst_trim.svg">
+<img height="24px" style="image-rendering: pixelated;" alt="⚙️" title="Applies to more than one item" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/group.svg">
