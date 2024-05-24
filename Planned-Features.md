@@ -1,5 +1,5 @@
 ## Planned
-- Support for falling blocks and possibly display entities
+- ~Support for falling blocks and possibly display entities~ - implemented in v1.8
 - Store light positions globally to fix possible leftovers after uninstallation
 
 ## Colored Lights
