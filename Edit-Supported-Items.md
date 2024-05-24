@@ -2,7 +2,7 @@ This data pack supports editing light levels and water sensitivity for any item 
 
 ### Light Level
 
-To edit the light level of an item, unzip the data pack and locate to _/data/dynamiclights/tags/items/light_level/_. Here you will find the three files `6.json`, `9.json` and `15.json`, each corresponding to the desired light level.
+To edit the light level of an item, unzip the data pack and locate to _/data/dynamiclights/tags/items/light_level/_. Here you will find the files `3.json`, `6.json`, `9.json`, `12.json` and `15.json`, each corresponding to the desired light level.
 
 Simply add the item id to the correct file. Make sure that the item is only mentioned once in any of the files and that the file is correctly formatted to match the JSON specifications.
 
