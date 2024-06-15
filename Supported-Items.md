@@ -65,7 +65,7 @@ By default, there are no light level 12 items
 <img height="100px" alt="Enchanting Table" title="Enchanting Table" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/ENCHANTING_TABLE.png">
 <img height="100px" alt="Ender Chest" title="Ender Chest" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/ENDER_CHEST.png">
 <img height="100px" alt="Sculk Catalyst" title="Sculk Catalyst" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/SCULK_CATALYST.png">
-<img height="100px" alt="Vault" title="(upcoming 1.21) Vault" src="https://minecraft.wiki/images/Vault_JE4_BE4.png">
+<img height="100px" alt="Vault" title="Vault" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/VAULT.png">
 <img height="100px" style="image-rendering: pixelated;" alt="All enchanted items" title="All enchanted items (toggleable via the settings menu)" src="https://minecraft.wiki/images/Enchanted_Book.gif">
 <img height="24px" style="image-rendering: pixelated;" alt="⚙️" title="Applies to more than one item" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/group.svg">
 <img height="100px" style="image-rendering: pixelated;" alt="Amethyst Trimmed Armor" title="Amethyst Trimmed Armor (toggleable via the settings menu)" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/amethyst_trim.svg">
