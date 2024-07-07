@@ -1,14 +1,14 @@
 <br>
 <p align="center">
 <a href="https://www.curseforge.com/minecraft/texture-packs/tschipcrafts-dynamic-lights">
-<img width="40px" alt="CurseForge logo" title="View data pack on CurseForge" src="https://gistcdn.githack.com/Tschipcraft/3e0cc25f719cd508db304e08aa2135a7/raw/9bb1921e27ed1e16b555b34a4b145a48d884a010/curseforge.svg">
+<img width="40px" alt="CurseForge logo" title="View data pack on CurseForge" src="https://raw.githubusercontent.com/Tschipcraft/badges/main/assets/curseforge-orange.svg">
 </a>
 
 <a href="https://modrinth.com/datapack/dynamic-lights">
 <picture>
-  <source width="40px" media="(prefers-color-scheme: dark)" srcset="https://github.com/modrinth/art/blob/main/Branding/Mark/mark-dark.svg">
-  <source width="40px" media="(prefers-color-scheme: light)" srcset="https://github.com/modrinth/art/blob/main/Branding/Mark/mark-light.svg">
-  <img width="40px" alt="Modrinth logo" title="View data pack on Modrinth" src="https://github.com/modrinth/art/blob/main/Branding/Mark/mark-dark.svg">
+  <source width="40px" media="(prefers-color-scheme: dark)" srcset="https://web.archive.org/web/20230511151534if_/https://raw.githubusercontent.com/modrinth/art/main/Branding/Mark/mark-dark.svg">
+  <source width="40px" media="(prefers-color-scheme: light)" srcset="https://web.archive.org/web/20240619012047if_/https://raw.githubusercontent.com/modrinth/art/main/Branding/Mark/mark-light.svg">
+  <img width="40px" alt="Modrinth logo" title="View data pack on Modrinth" src="https://web.archive.org/web/20230511151534if_/https://raw.githubusercontent.com/modrinth/art/main/Branding/Mark/mark-dark.svg">
 </picture>
 </a>
 
