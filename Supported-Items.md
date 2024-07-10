@@ -66,7 +66,8 @@ By default, there are no light level 12 items
 <img height="100px" alt="Ender Chest" title="Ender Chest" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/ENDER_CHEST.png">
 <img height="100px" alt="Sculk Catalyst" title="Sculk Catalyst" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/SCULK_CATALYST.png">
 <img height="100px" alt="Vault" title="Vault" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/VAULT.png">
-<img height="100px" style="image-rendering: pixelated;" alt="All enchanted items" title="All enchanted items (toggleable via the settings menu)" src="https://minecraft.wiki/images/Enchanted_Book.gif">
+<!--- Original URL for enchanted book: https://minecraft.wiki/images/Enchanted_Book.gif (Too large (>10MB) for GitHub camo) -->
+<img height="100px" alt="All enchanted items" title="All enchanted items (toggleable via the settings menu)" src="https://tschipcraft.ddns.net/mod_resources/dynamic-lights/Enchanted_Book.gif">
 <img height="24px" style="image-rendering: pixelated;" alt="⚙️" title="Applies to more than one item" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/group.svg">
 <img height="100px" style="image-rendering: pixelated;" alt="Amethyst Trimmed Armor" title="Amethyst Trimmed Armor (toggleable via the settings menu)" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/amethyst_trim.svg">
 <img height="24px" style="image-rendering: pixelated;" alt="⚙️" title="Applies to more than one item" src="https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/group.svg">
