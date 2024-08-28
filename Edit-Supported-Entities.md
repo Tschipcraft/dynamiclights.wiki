@@ -1,4 +1,4 @@
-This data pack supports editing light levels for any entity in the game.
+This project supports editing light levels for any entity in the game.
 
 Since Mojang decided to rename the registries for Minecraft 1.21, there are two locations for light levels:
 
