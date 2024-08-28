@@ -9,4 +9,4 @@
      Make sure to change the extension from <kbd>.zip</kbd> to <kbd>.jar</kbd> for the mod version to be recognized
 
 > [!Note]
-> All <kbd>.class</kbd> files in the _src_ folder for the mod version have been precompiled into the _net_ folder. Changing them will have no effect unless you go through the hassle of importing them into a Forge/Fabric/Quilt Development Environment and compiling them yourself. This may change in the future if my GitHub workflow skills improve.
+> All <kbd>.java</kbd> files in the _src_ folder for the mod version have been precompiled into the _net_ folder. Changing them will have no effect unless you go through the hassle of importing them into a Forge/Fabric/Quilt Development Environment and compiling them yourself. This may change in the future if my GitHub workflow skills improve.
