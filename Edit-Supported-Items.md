@@ -62,7 +62,7 @@ Since Mojang decided to rename the registries for Minecraft 1.21, there are two 
 > [!Tip]
 > If you want to add a failsafe (e.g. when adding modded or version dependent items), wrap the entries inside a `{"id": "<id>", "required": false}` block.
 
-As an alternative to unpacking and installing third-party tools, you can also [[build the project from source|Building-from-Source]].
+As an alternative to installing third-party tools for unpacking the mod version, you can also [[build the project from source|Building-from-Source]].
 
 ## For Mod Developers
 
