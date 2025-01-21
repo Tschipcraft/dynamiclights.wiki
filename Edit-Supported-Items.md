@@ -15,7 +15,7 @@ Since Mojang decided to rename the registries for Minecraft 1.21, there are two 
 1. To edit the light level of an item, unzip the data pack and navigate to the light level directory.  
    Here you will find the files `3.json`, `6.json`, `9.json`, `12.json` and `15.json`, each corresponding to the desired light level.
 
-2. Simply add the item ID to the correct file. Make sure that the item is only mentioned once in any of the files and that the file is properly formatted according to the JSON specifications.
+2. Simply add the item ID to the correct file. Make sure that the item is only mentioned once in any of the files and that the file is [properly formatted according to the JSON specifications](https://jsonformatter.curiousconcept.com/?template=twospace).
 
 3. Re-zip the data pack if needed.
 
@@ -26,7 +26,7 @@ Since Mojang decided to rename the registries for Minecraft 1.21, there are two 
 1. To edit the water sensitivity of an item, unzip the data pack and navigate to the water sensitivity directory.  
    Here you will find the files `turn_off.json` and `turn_on.json`. Items specified in turn_off.json will turn **off** in water, and items specified in turn_on.json will turn **on** in water.
 
-2. Add the item ID to the correct file. Please make sure that the specified item also has an assigned light level as mentioned above, and that the edited file is properly formatted according to the JSON specifications.
+2. Add the item ID to the correct file. Please make sure that the specified item also has an assigned light level as mentioned above, and that the edited file is [properly formatted according to the JSON specifications](https://jsonformatter.curiousconcept.com/?template=twospace).
 
 3. Re-zip the data pack if needed.
 
@@ -42,9 +42,9 @@ Since Mojang decided to rename the registries for Minecraft 1.21, there are two 
 1. To edit the light level of an item, unzip the mod using tools like [7-zip](https://github.com/ip7z/7zip) (or forks of it like [NanaZip](https://github.com/M2Team/NanaZip)) and navigate to the light level directory.  
    Here you will find the files `3.json`, `6.json`, `9.json`, `12.json` and `15.json`, each corresponding to the desired light level.
 
-2. Simply add the item ID to the correct file. Make sure that the item is only mentioned once in any of the files and that the file is properly formatted according to the JSON specifications.
+2. Simply add the item ID to the correct file. Make sure that the item is only mentioned once in any of the files and that the file is [properly formatted according to the JSON specifications](https://jsonformatter.curiousconcept.com/?template=twospace).
 
-3. Re-zip the mod and change the extension back to <kbd>.jar</kbd>.
+3. Re-zip the mod and change the file extension back to <kbd>.jar</kbd>.
 
 [Take a look at the files here on GitHub](https://github.com/Tschipcraft/dynamiclights/tree/master/data/dynamiclights/tags/item/light_level).
 
@@ -53,9 +53,9 @@ Since Mojang decided to rename the registries for Minecraft 1.21, there are two 
 1. To edit the water sensitivity of an item, unzip the mod and navigate to the water sensitivity directory.  
    Here you will find the files `turn_off.json` and `turn_on.json`. Items specified in turn_off.json will turn **off** in water, and items specified in turn_on.json will turn **on** in water.
 
-2. Add the item ID to the correct file. Please make sure that the specified item also has an assigned light level as mentioned above, and that the edited file is properly formatted according to the JSON specifications.
+2. Add the item ID to the correct file. Please make sure that the specified item also has an assigned light level as mentioned above, and that the edited file is [properly formatted according to the JSON specifications](https://jsonformatter.curiousconcept.com/?template=twospace).
 
-3. Re-zip the mod and change the extension back to <kbd>.jar</kbd>.
+3. Re-zip the mod and change the file extension back to <kbd>.jar</kbd>.
 
 [Take a look at the files here on GitHub](https://github.com/Tschipcraft/dynamiclights/tree/master/data/dynamiclights/tags/item/water_sensitive).
 
