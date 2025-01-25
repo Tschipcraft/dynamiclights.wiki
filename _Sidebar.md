@@ -3,6 +3,6 @@
   - [[Edit Supported Items|Edit-Supported-Items]]
 - [[Supported Entities|Supported-Entities]]
   - [[Edit Supported Entities|Edit-Supported-Entities]]
-- [[Planned Features|Planned-Features]]
+- [[Building from Source|Building-from-Source]]
 
 [[Return to Home|Home]]
