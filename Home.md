@@ -2,8 +2,10 @@
 
 ### Wiki Pages
 - [[Supported Items|Supported-Items]]
+  - [[Edit Supported Items|Edit-Supported-Items]]
 - [[Supported Entities|Supported-Entities]]
-- [[Planned Features|Planned-Features]]
+  - [[Edit Supported Entities|Edit-Supported-Entities]]
+- [[Building from Source|Building-from-Source]]
 
 ### Menu
 ![Menu](https://raw.githubusercontent.com/Tschipcraft/dynamiclights/master/wiki/menu.svg)
@@ -19,11 +21,7 @@ This menu can be accessed with the command `/function dynamiclights:settings` or
   * **Sound Cues:** If enabled, plays sounds when items turn on or off inside water. Also affects sound cues from Riptide and Channeling enchanted tridents.
   * **Rain Check:** If enabled, touching rain counts as being inside water.
 
-> <picture>
->   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mqxx/GitHub-Markdown/main/blockquotes/badge/light-theme/warning.svg">
->   <img alt="Warning" src="https://raw.githubusercontent.com/Mqxx/GitHub-Markdown/main/blockquotes/badge/dark-theme/warning.svg">
-> </picture><br>
->
+> [!warning]
 > Enabling light emitting from enchanted items could lead to decreased performance of mob farms.
 
 This data pack features a version checker which notifies you, if you are playing with an (to the data pack) unknown version. If the data pack works fine on a newer Minecraft version, and I'm just too lazy to update it in time, you can turn it off with the command `/scoreboard players set $global tvc_ignore 1`.
