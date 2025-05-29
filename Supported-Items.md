@@ -27,9 +27,9 @@ If you want an item to be added or changed, let me know [by opening an issue her
 <img height="100px" alt="End Rod" title="End Rod" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/END_ROD.png">
 <img height="100px" alt="Beacon" title="Beacon" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/BEACON.png">
 <img height="90" alt="Conduit" title="Conduit" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/CONDUIT.png">
-<img height="100px" alt="Pearlescent Froglight" title="Pearlescent Froglight" src="https://minecraft.wiki/images/Pearlescent_Froglight_BE2.png">
-<img height="100px" alt="Verdant Froglight" title="Verdant Froglight" src="https://minecraft.wiki/images/Verdant_Froglight_BE2.png">
-<img height="100px" alt="Ochre Froglight" title="Ochre Froglight" src="https://minecraft.wiki/images/Ochre_Froglight_BE2.png">
+<img height="100px" alt="Pearlescent Froglight" title="Pearlescent Froglight" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/PEARLESCENT_FROGLIGHT.png">
+<img height="100px" alt="Verdant Froglight" title="Verdant Froglight" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/VERDANT_FROGLIGHT.png">
+<img height="100px" alt="Ochre Froglight" title="Ochre Froglight" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/main/assets/OCHRE_FROGLIGHT.png">
 
 ## Light Level 12 Items
 By default, there are no light level 12 items
