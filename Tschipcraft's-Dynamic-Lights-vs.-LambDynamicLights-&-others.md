@@ -1,7 +1,7 @@
 
 |                                | LambDynamicLights                                                                                                                                | Tschipcraft's Dynamic Lights                                                                                                                                                                                                               |
 | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Works on                       | Fabric, Quilt  (Unofficial (Neo)Forge ports are available but may not be up-to-date)<sup>[1](#ports)</sup>                                       | Vanilla (yes, also on Realms), Fabric, Quilt, NeoForge, Forge, Bukkit, Spigot, Paper<sup>[2](#paper)</sup>, any forks of Paper<sup>[2](#paper)</sup> and any combination in between as long as it supports data packs |
+| Works on                       | Fabric, Quilt  (Unofficial (Neo)Forge ports are available but may not be up-to-date)<sup>[1](#ports)</sup>                                       | Vanilla (yes, even on Realms), Fabric, Quilt, NeoForge, Forge, Bukkit, Spigot, Paper<sup>[2](#paper)</sup>, any forks of Paper<sup>[2](#paper)</sup> and any combination in between as long as it supports data packs |
 | Side                           | Client-side<sup>[3](#side)</sup>                                                                                                                 | Server-side<sup>[3](#side)</sup>                                                                                                                                                                                                           |
 | Technique                      | Rendering changes, [for more details check out this wiki page](https://github.com/LambdAurora/LambDynamicLights/blob/1.21.5/HOW_DOES_IT_WORK.md) | Vanilla Light Block<sup>[4](#lightblock)</sup>                                                                                                                                                                                             |
 | Mod compatibility              | Might cause some issues with other rendering changing mods, but generally good support out of the box                                            | No rendering changes, issues - if any - will relate to block updates/properties (e.g. [#17](https://github.com/Tschipcraft/dynamiclights/issues/17))                                                                                       |
@@ -19,7 +19,7 @@ Comparable to server-side: [Atomicstrykergrumpy's Dynamic Lights](https://www.cu
 
 ***
 
-<a name="paper">2</a>: There have been minor problems with Paper in the past, see [#45](https://github.com/Tschipcraft/dynamiclights/issues/45). Please report any issues you might encounter.
+<a name="paper">2</a>: There have been minor problems with Paper in the past, see [#45](https://github.com/Tschipcraft/dynamiclights/issues/45). Please report any issues.
 
 ***
 
@@ -27,15 +27,15 @@ Comparable to server-side: [Atomicstrykergrumpy's Dynamic Lights](https://www.cu
 
 ### **Client-side**
 
-- Each player needs to install the mod on their own game.
-- Works on any server, even if the server doesn’t have the mod.
-- Other players won’t see your lights unless they have the mod too.
+- Each player needs to install the mod.
+- Works on any server, even if the server doesn't have the mod.
+- Other players won't see your lights unless they have the mod too.
 
 ### **Server-side:**
 
 - Only the server needs to have the mod installed.
-- Works for all players who join the server, even if they don’t have the mod themselves.
-- If a server doesn’t have the mod, it won’t work—even if you have it installed on your game.
+- Works for all players who join the server, even if they don't have the mod themselves.
+- If a server doesn't have the mod, it won't work - even if you have it installed on your game.
 
 What about singleplayer or LAN worlds?
 
@@ -55,4 +55,4 @@ If you encounter issues, please report them, I try to prevent common cases.
 # Conclusion
 
 For heavily modded setups, client-side modpacks and for playing on external servers, I recommend [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) or similar client-side mods.  
-For server owners, realm players and casual vanilla+ modpacks feel free to use Tschipcraft's Dynamic Lights.
+For server owners, realm players and casual vanilla+ give Tschipcraft's Dynamic Lights a try :)
