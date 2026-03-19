@@ -32,13 +32,13 @@ If you want these entities to be changed, let me know [by opening an issue here 
 ## Light Level 15 Entities
 <img width="160px" alt="End Crystal" title="End Crystal" src="https://minecraft.wiki/images/End_Crystal_JE2.gif">
 <img width="120px" style="image-rendering: pixelated;" alt="Fire Ball" title="Fire Ball" src="https://minecraft.wiki/images/Fire_Charge_JE2_BE2.png">
-<img width="230px" alt="Shooting Ghast" title="Shooting Ghast" src="https://minecraft.wiki/images/Ghast_shooting_JE3_BE4.png">
+<img width="230px" alt="Shooting Ghast" title="Shooting Ghast" src="https://minecraft.wiki/images/Ghast_shooting_JE3.png">
 
 ## Light Level 12 Entities
 <img width="120px" style="image-rendering: pixelated;" alt="Dragon Fire Ball" title="Dragon Fire Ball" src="https://minecraft.wiki/images/Dragon_Fireball_JE2.png">
 
 ## Light Level 9 Entities
-<img width="130px" alt="Blaze" title="Blaze" src="https://minecraft.wiki/images/Blaze.gif">
+<img width="130px" alt="Blaze" title="Blaze" src="https://minecraft.wiki/images/Blaze_JE2.gif">
 <img width="150px" alt="Glow Squid" title="Glow Squid" src="https://minecraft.wiki/images/Glow_Squid_JE1.gif">
 <img width="110px" alt="Glow Item Frame" title="Glow Item Frame" src="https://minecraft.wiki/images/Glow_Item_Frame_JE1_BE3.png">
 <img width="90px" alt="Spectral Arrow" title="Spectral Arrow" src="https://minecraft.wiki/images/Spectral_Arrow_JE3.png">
