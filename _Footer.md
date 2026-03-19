@@ -13,7 +13,7 @@
 </a>
 
 <a href="https://www.planetminecraft.com/data-pack/dynamic-lights-5048593/">
-<img width="40px" alt="PlanetMinecraft logo" title="View data pack on PlanetMinecraft" src="https://www.planetminecraft.com/images/layout/favicon-128.png">
+<img width="40px" alt="PlanetMinecraft logo" title="View data pack on PlanetMinecraft" src="https://wsrv.nl/?url=https%3A%2F%2Fwww.planetminecraft.com%2Fimages%2Flayout%2Ffavicon-128.png&n=-1">
 </a>
 
 <a href="https://tschipcraft.ddns.net/en/dynamiclights.html">
