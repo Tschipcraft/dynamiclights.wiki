@@ -1,15 +1,20 @@
+ ### TL;DR
+
+For heavily modded setups, client-side modpacks and for playing on external servers, I highly recommend choosing [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) or similar client-side mods.  
+For casual vanilla+ server owners, realm players and experimentalists give Tschipcraft's Dynamic Lights a try :)
+
+***
 
 |                                | LambDynamicLights                                                                                                                                | Tschipcraft's Dynamic Lights                                                                                                                                                                                                               |
 | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Works on                       | Fabric, Quilt  (Unofficial (Neo)Forge ports are available but may not be up-to-date)<sup>[1](#ports)</sup>                                       | Vanilla (yes, even on Realms), Fabric, Quilt, NeoForge, Forge, Bukkit, Spigot, Paper<sup>[2](#paper)</sup>, any forks of Paper<sup>[2](#paper)</sup> and any combination in between as long as it supports data packs |
 | Side                           | Client-side<sup>[3](#side)</sup>                                                                                                                 | Server-side<sup>[3](#side)</sup>                                                                                                                                                                                                           |
 | Technique                      | Rendering changes, [for more details check out this wiki page](https://github.com/LambdAurora/LambDynamicLights/blob/1.21.5/HOW_DOES_IT_WORK.md) | Vanilla Light Block<sup>[4](#lightblock)</sup>                                                                                                                                                                                             |
-| Mod compatibility              | Might cause some issues with other rendering changing mods, but generally good support out of the box                                            | No rendering changes, issues - if any - will relate to block updates/properties (e.g. [#17](https://github.com/Tschipcraft/dynamiclights/issues/17))                                                                                       |
+| Mod compatibility              | Might cause some issues with other rendering changing mods, but generally good support out of the box                                            | No rendering changes, issues will relate to block updates/properties (e.g. [#17](https://github.com/Tschipcraft/dynamiclights/issues/17))                                                                                       |
 | Mod support                    | Yes, amazing mod support with the ability to deduce item light levels from their block counterpart on the fly                                    | No, some mods might get hardcoded support in the future, see [#38](https://github.com/Tschipcraft/dynamiclights/issues/38)                                                                                                                 |
 | Curios/Trinkets support        | Yes, for other mods check out [Radiant Gear](https://modrinth.com/mod/AtT9wm5O)                                                              | Curios is supported, Trinkets might come in the future                                                                                                                                                                                     |
 | Smooth blending between blocks | Yes                                                                                                                                              | No, restricted to the block grid due to using the light *block*                                                                                                                                                                            |
 | Performance                    | Good, actual impact depends on the client                                                                                                        | Could be better, on a vanilla server setup 1 tick takes around 2-3ms more (1 tick has to finish in 50ms for 20 TPS)                                                                                                                       |
-| Standout feature               | Attention to detail, even firefly particles will get a tiny light source attached to them                                                        | Condition based items like water sensitive items will play sounds                                                                                                                                                                          |
 
 <a name="ports">1</a>: The ports (or multiloader forks) I've found so far are: [RyoamicLights](https://modrinth.com/mod/reCfnRvJ) (Multiloader), [Sodium/Embeddium Dynamic Lights](https://www.curseforge.com/minecraft/mc-mods/dynamiclights-reforged) (Multiloader), [LambDynamicLights [Unofficial NeoForge]](https://modrinth.com/mod/g1BboDNl) (NeoForge only), [DynamicLightsReforged](https://github.com/txnimc/DynamicLightsReforged) (Forge)
 
@@ -49,10 +54,3 @@ In Minecraft 1.17, the light block has been added to the game. Tschipcraft's Dyn
 Unfortunately, even though the block looks like air, in some cases it behaves like bedrock. It will block pistons and explosion damage if placed unluckily. Tschipcraft's Dynamic Lights has some checks in place to prevent this, but they are not exhaustive and may miss special cases, as each additional check degrades performance.
 
 If you encounter issues, please report them, I try to prevent common cases.
-
-***
-
-# Conclusion
-
-For heavily modded setups, client-side modpacks and for playing on external servers, I recommend [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) or similar client-side mods.  
-For server owners, realm players and casual vanilla+ give Tschipcraft's Dynamic Lights a try :)
