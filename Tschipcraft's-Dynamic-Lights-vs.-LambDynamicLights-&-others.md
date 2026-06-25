@@ -44,7 +44,7 @@ Comparable to server-side: [Atomicstrykergrumpy's Dynamic Lights](https://www.cu
 
 What about singleplayer or LAN worlds?
 
-When you play singleplayer or host a world for friends (like over LAN or with mods like [e4mc](https://modrinth.com/mod/qANg5Jrr)), your game acts as the server. So if _you_ have Dynamic Lights installed, everyone who joins will automatically see the effects.
+When you play singleplayer or host a world for friends (like over LAN or with mods like [e4mc](https://modrinth.com/mod/qANg5Jrr)), your game acts as the server. So if _you_ have Tschipcraft's Dynamic Lights installed, everyone who joins will automatically see the effects.
 
 ***
 
