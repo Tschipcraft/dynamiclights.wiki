@@ -15,16 +15,16 @@ However, right now this is just an idea and may present itself impracticable to 
 <a href="https://github.com/bradleyq/light_painter">
   <picture>
     <source 
-      srcset="https://github-readme-stats.vercel.app/api/pin/?username=bradleyq&repo=light_painter&theme=github_dark&show_owner=true&border_color=30363d"
+      srcset="https://github-stats-extended.vercel.app/api/pin/?username=bradleyq&repo=light_painter&theme=github_dark&show_owner=true&border_color=30363d"
       media="(prefers-color-scheme: dark)"
       height=140px
     />
     <source
-      srcset="https://github-readme-stats.vercel.app/api/pin/?username=bradleyq&repo=light_painter&theme=default&show_owner=true"
+      srcset="https://github-stats-extended.vercel.app/api/pin/?username=bradleyq&repo=light_painter&theme=default&show_owner=true"
       media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
       height=140px
     />
-    <img height=140px src="https://github-readme-stats.vercel.app/api/pin/?username=bradleyq&repo=light_painter&theme=transparent&show_owner=true" alt="Bradleyq's Light Painter"/>
+    <img height=140px src="https://github-stats-extended.vercel.app/api/pin/?username=bradleyq&repo=light_painter&theme=transparent&show_owner=true" alt="Bradleyq's Light Painter"/>
   </picture> 
 </p>
 
